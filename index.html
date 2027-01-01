@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Pricing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="pricing-secction">
+        <header class="pricing-header">
+            <h1>Simple,Transparent pricing</h1>
+            <p>Choose the plan that fits your workflow.</p>
+
+            <div class="toggle-container">
+                <span>Monthly</span>
+                <label class="switch">
+                    <input type="checkbox" id="billing-toggle">
+                    <span class="slider"></span>
+                </label>
+                <span>Yearly <strong class="discount">Save 20%</strong></span>
+            </div>
+        </header>
+        <!-- Card:1 -->
+        <div class="cards-container">
+            <article class="card">
+            <h2 class="title">Starter</h2>
+            <p class="card-desc">Perfect for solo developers and side projects.</p>
+            <div class="price">
+                <span class="amount" data-monthly="$9" data-yearly="$86">$9</span>
+                <span class="period">/month</span>
+            </div>
+            <ul class="features">
+                <li>Up to 5 active projects</li>
+                <li>10 GB cloud storage</li>
+                <li>Basic analytics dashboard</li>
+                <li>Community email support</li>
+            </ul>
+            <button class="btn">Get Started</button>
+        </article>
+        <!-- Card:2 -->
+            <article class="card popular">
+            <span class="badge">Most Popular</span>
+            <h2 class="title">Pro</h2>
+            <p class="card-desc">Best for growing teams shipping faster.</p>
+            <div class="price">
+                <span class="amount" data-monthly="$29" data-yearly="$278">$29</span>
+                <span class="period">/month</span>
+            </div>
+            <ul class="features">
+               <li>Unlimited active projects</li>
+                <li>100 GB cloud storage</li>
+                <li>Advanced analytics & exports</li>
+                <li>Priority 24/7 chat support</li>
+            </ul>
+            <button class="btn btn-primary">Start Free Trial</button>
+        </article>
+        <!-- card:3 -->
+            <article class="card">
+            <h2 class="title">Enterprises</h2>
+            <p class="card-desc">Custom power and security for large organizations.</p>
+            <div class="price">
+                <span class="amount" data-monthly="$79" data-yearly="$758">$79</span>
+                <span class="period">/month</span>
+            </div>
+            <ul class="features">
+                <li>Unlimited everything</li>
+                <li>1 TB dedicated storage</li>
+                <li>Custom API & SSO security</li>
+                <li>Dedicated account manager</li>
+            </ul>
+            <button class="btn">Contact Sales</button>
+        </article>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>

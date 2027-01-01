@@ -1,0 +1,189 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+body{
+    background-color: rgb(29, 29, 29);
+    color: #f3f4f6;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background: radial-gradient(circle at top center, rgba(56, 189, 248, 0.12), transparent 55%),
+                rgb(29, 29, 29);
+}
+.pricing-header{
+    text-align: center;
+    margin-bottom: 48px;
+}
+.pricing-header h1{
+    font-size: 2.4rem;
+    margin-bottom: 8px;
+}
+.pricing-header p{
+    color: #9ca3af;
+    margin-bottom: 24px;
+}
+.toggle-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.95rem;
+}
+.discount {
+    color: #38bdf8;
+    font-size: 0.85rem;
+    margin-left: 4px;
+}
+.switch{
+    position: relative;
+    display: inline-block;
+    width: 52px;
+    height: 28px;
+}
+.switch input{
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+.slider{
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background-color: #3f3f46;
+    border-radius: 999px;
+    transition: background-color 0.3s ease;
+}
+.slider::before {
+    content: "";
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    left: 4px;
+    bottom: 4px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+.switch input:checked + .slider {
+    background-color: #38bdf8;
+}
+.switch input:checked + .slider::before {
+    transform: translateX(24px);
+}
+.cards-container{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+    max-width: 1100px;
+}
+.card{
+    position: relative;
+    background-color: rgb(38, 38, 42);
+    border: 1.5px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 32px 28px;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover{
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.35), 0 12px 30px rgba(0, 0, 0, 0.5)   ;
+}
+.card.popular {
+    border-color: rgba(56, 189, 248, 0.5);
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.15);
+    transform: scale(1.03);
+}
+.card.popular:hover {
+    transform: scale(1.03) translateY(-8px);
+}
+.badge{
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    background: linear-gradient(135deg, #18303a, #8892ea);
+    color: #0f172a;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 999px;
+}
+.title {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #9ca3af;
+    margin-bottom: 12px;
+}
+.price {
+    margin-bottom: 12px;
+}
+.price .amount {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+.price .period {
+    font-size: 0.95rem;
+    color: #9ca3af;
+}
+.card-desc {
+    font-size: 0.9rem;
+    color: #9ca3af;
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+.features {
+    list-style: none;
+    margin-bottom: 32px;
+    flex-grow: 1;
+}
+.features li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 12px;
+    font-size: 0.92rem;
+    color: #d1d5db;
+}
+.features li::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 7px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #34d399;
+    box-shadow: 0 0 8px rgba(52, 211, 153, 0.6);
+}
+.btn{
+    width: 100%;
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    background-color: rgb(48, 48, 54);
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
+}
+.btn:hover{
+   background: linear-gradient(135deg, #1a3948, #38bdf8 );
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.35), 0 12px 30px rgba(0, 0, 0, 0.5)   ;
+    color: #ffffff;
+}
+.btn-primary {
+    background: linear-gradient(135deg, #18303a, #8892ea);
+    border-color: #38bdf8;
+}
